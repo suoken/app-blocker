@@ -1,0 +1,159 @@
+{
+  "": {
+    "swift-dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/primary.swiftdeps"
+  },
+  "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/AppBlockerApp.swift": {
+    "dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/AppBlockerApp.d",
+    "object": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/AppBlockerApp.swift.o",
+    "swiftmodule": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/AppBlockerApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/AppBlockerApp.swiftdeps",
+    "diagnostics": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/AppBlockerApp.dia"
+  },
+  "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Models/InstalledApp.swift": {
+    "dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/InstalledApp.d",
+    "object": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/InstalledApp.swift.o",
+    "swiftmodule": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/InstalledApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/InstalledApp.swiftdeps",
+    "diagnostics": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/InstalledApp.dia"
+  },
+  "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Models/Rule.swift": {
+    "dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Rule.d",
+    "object": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Rule.swift.o",
+    "swiftmodule": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Rule~partial.swiftmodule",
+    "swift-dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Rule.swiftdeps",
+    "diagnostics": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Rule.dia"
+  },
+  "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Models/UsageRecord.swift": {
+    "dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/UsageRecord.d",
+    "object": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/UsageRecord.swift.o",
+    "swiftmodule": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/UsageRecord~partial.swiftmodule",
+    "swift-dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/UsageRecord.swiftdeps",
+    "diagnostics": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/UsageRecord.dia"
+  },
+  "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/AppMonitor.swift": {
+    "dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/AppMonitor.d",
+    "object": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/AppMonitor.swift.o",
+    "swiftmodule": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/AppMonitor~partial.swiftmodule",
+    "swift-dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/AppMonitor.swiftdeps",
+    "diagnostics": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/AppMonitor.dia"
+  },
+  "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/Enforcer.swift": {
+    "dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Enforcer.d",
+    "object": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Enforcer.swift.o",
+    "swiftmodule": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Enforcer~partial.swiftmodule",
+    "swift-dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Enforcer.swiftdeps",
+    "diagnostics": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Enforcer.dia"
+  },
+  "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/InstalledAppsScanner.swift": {
+    "dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/InstalledAppsScanner.d",
+    "object": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/InstalledAppsScanner.swift.o",
+    "swiftmodule": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/InstalledAppsScanner~partial.swiftmodule",
+    "swift-dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/InstalledAppsScanner.swiftdeps",
+    "diagnostics": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/InstalledAppsScanner.dia"
+  },
+  "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/LaunchAtLogin.swift": {
+    "dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/LaunchAtLogin.d",
+    "object": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/LaunchAtLogin.swift.o",
+    "swiftmodule": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/LaunchAtLogin~partial.swiftmodule",
+    "swift-dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/LaunchAtLogin.swiftdeps",
+    "diagnostics": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/LaunchAtLogin.dia"
+  },
+  "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/LimitOverlayController.swift": {
+    "dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/LimitOverlayController.d",
+    "object": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/LimitOverlayController.swift.o",
+    "swiftmodule": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/LimitOverlayController~partial.swiftmodule",
+    "swift-dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/LimitOverlayController.swiftdeps",
+    "diagnostics": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/LimitOverlayController.dia"
+  },
+  "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/RulesStore.swift": {
+    "dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/RulesStore.d",
+    "object": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/RulesStore.swift.o",
+    "swiftmodule": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/RulesStore~partial.swiftmodule",
+    "swift-dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/RulesStore.swiftdeps",
+    "diagnostics": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/RulesStore.dia"
+  },
+  "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/SleepWakeObserver.swift": {
+    "dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/SleepWakeObserver.d",
+    "object": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/SleepWakeObserver.swift.o",
+    "swiftmodule": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/SleepWakeObserver~partial.swiftmodule",
+    "swift-dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/SleepWakeObserver.swiftdeps",
+    "diagnostics": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/SleepWakeObserver.dia"
+  },
+  "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/Storage.swift": {
+    "dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Storage.d",
+    "object": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Storage.swift.o",
+    "swiftmodule": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Storage~partial.swiftmodule",
+    "swift-dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Storage.swiftdeps",
+    "diagnostics": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Storage.dia"
+  },
+  "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/TestMode.swift": {
+    "dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/TestMode.d",
+    "object": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/TestMode.swift.o",
+    "swiftmodule": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/TestMode~partial.swiftmodule",
+    "swift-dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/TestMode.swiftdeps",
+    "diagnostics": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/TestMode.dia"
+  },
+  "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/UsageStore.swift": {
+    "dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/UsageStore.d",
+    "object": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/UsageStore.swift.o",
+    "swiftmodule": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/UsageStore~partial.swiftmodule",
+    "swift-dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/UsageStore.swiftdeps",
+    "diagnostics": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/UsageStore.dia"
+  },
+  "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/AppPickerView.swift": {
+    "dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/AppPickerView.d",
+    "object": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/AppPickerView.swift.o",
+    "swiftmodule": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/AppPickerView~partial.swiftmodule",
+    "swift-dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/AppPickerView.swiftdeps",
+    "diagnostics": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/AppPickerView.dia"
+  },
+  "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/Formatting.swift": {
+    "dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Formatting.d",
+    "object": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Formatting.swift.o",
+    "swiftmodule": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Formatting~partial.swiftmodule",
+    "swift-dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Formatting.swiftdeps",
+    "diagnostics": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Formatting.dia"
+  },
+  "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/LimitReachedView.swift": {
+    "dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/LimitReachedView.d",
+    "object": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/LimitReachedView.swift.o",
+    "swiftmodule": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/LimitReachedView~partial.swiftmodule",
+    "swift-dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/LimitReachedView.swiftdeps",
+    "diagnostics": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/LimitReachedView.dia"
+  },
+  "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/MenuBarContentView.swift": {
+    "dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/MenuBarContentView.d",
+    "object": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/MenuBarContentView.swift.o",
+    "swiftmodule": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/MenuBarContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/MenuBarContentView.swiftdeps",
+    "diagnostics": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/MenuBarContentView.dia"
+  },
+  "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/ProgressRingView.swift": {
+    "dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/ProgressRingView.d",
+    "object": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/ProgressRingView.swift.o",
+    "swiftmodule": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/ProgressRingView~partial.swiftmodule",
+    "swift-dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/ProgressRingView.swiftdeps",
+    "diagnostics": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/ProgressRingView.dia"
+  },
+  "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/RuleEditorView.swift": {
+    "dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/RuleEditorView.d",
+    "object": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/RuleEditorView.swift.o",
+    "swiftmodule": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/RuleEditorView~partial.swiftmodule",
+    "swift-dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/RuleEditorView.swiftdeps",
+    "diagnostics": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/RuleEditorView.dia"
+  },
+  "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/RuleListView.swift": {
+    "dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/RuleListView.d",
+    "object": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/RuleListView.swift.o",
+    "swiftmodule": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/RuleListView~partial.swiftmodule",
+    "swift-dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/RuleListView.swiftdeps",
+    "diagnostics": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/RuleListView.dia"
+  },
+  "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/SettingsView.swift": {
+    "dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/SettingsView.d",
+    "object": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/SettingsView.swift.o",
+    "swiftmodule": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/SettingsView~partial.swiftmodule",
+    "swift-dependencies": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/SettingsView.swiftdeps",
+    "diagnostics": "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/SettingsView.dia"
+  }
+}

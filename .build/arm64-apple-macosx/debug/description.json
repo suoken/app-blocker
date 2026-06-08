@@ -1,0 +1,638 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.AppBlocker-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/sources",
+      "importPath" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/AppBlockerApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Models/InstalledApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Models/Rule.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Models/UsageRecord.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/AppMonitor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/Enforcer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/InstalledAppsScanner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/LaunchAtLogin.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/LimitOverlayController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/RulesStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/SleepWakeObserver.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/Storage.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/TestMode.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/UsageStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/AppPickerView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/Formatting.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/LimitReachedView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/MenuBarContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/ProgressRingView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/RuleEditorView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/RuleListView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/SettingsView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "AppBlocker",
+      "moduleOutputPath" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/Modules/AppBlocker.swiftmodule",
+      "objects" : [
+        "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/AppBlockerApp.swift.o",
+        "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/InstalledApp.swift.o",
+        "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Rule.swift.o",
+        "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/UsageRecord.swift.o",
+        "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/AppMonitor.swift.o",
+        "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Enforcer.swift.o",
+        "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/InstalledAppsScanner.swift.o",
+        "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/LaunchAtLogin.swift.o",
+        "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/LimitOverlayController.swift.o",
+        "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/RulesStore.swift.o",
+        "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/SleepWakeObserver.swift.o",
+        "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Storage.swift.o",
+        "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/TestMode.swift.o",
+        "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/UsageStore.swift.o",
+        "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/AppPickerView.swift.o",
+        "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Formatting.swift.o",
+        "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/LimitReachedView.swift.o",
+        "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/MenuBarContentView.swift.o",
+        "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/ProgressRingView.swift.o",
+        "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/RuleEditorView.swift.o",
+        "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/RuleListView.swift.o",
+        "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/SettingsView.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j12",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "AppBlocker_main",
+        "-swift-version",
+        "5",
+        "-I",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-L",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-plugin-path",
+        "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "app_blocker"
+      ],
+      "outputFileMapPath" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/AppBlockerApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/InstalledApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Rule.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/UsageRecord.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/AppMonitor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Enforcer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/InstalledAppsScanner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/LaunchAtLogin.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/LimitOverlayController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/RulesStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/SleepWakeObserver.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Storage.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/TestMode.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/UsageStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/AppPickerView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Formatting.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/LimitReachedView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/MenuBarContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/ProgressRingView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/RuleEditorView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/RuleListView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/SettingsView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/Modules/AppBlocker.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/AppBlockerApp.swift",
+        "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Models/InstalledApp.swift",
+        "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Models/Rule.swift",
+        "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Models/UsageRecord.swift",
+        "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/AppMonitor.swift",
+        "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/Enforcer.swift",
+        "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/InstalledAppsScanner.swift",
+        "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/LaunchAtLogin.swift",
+        "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/LimitOverlayController.swift",
+        "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/RulesStore.swift",
+        "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/SleepWakeObserver.swift",
+        "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/Storage.swift",
+        "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/TestMode.swift",
+        "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/UsageStore.swift",
+        "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/AppPickerView.swift",
+        "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/Formatting.swift",
+        "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/LimitReachedView.swift",
+        "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/MenuBarContentView.swift",
+        "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/ProgressRingView.swift",
+        "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/RuleEditorView.swift",
+        "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/RuleListView.swift",
+        "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/SettingsView.swift"
+      ],
+      "tempsPath" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "AppBlocker" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "AppBlocker",
+      "-package-name",
+      "app_blocker",
+      "-c",
+      "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/AppBlockerApp.swift",
+      "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Models/InstalledApp.swift",
+      "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Models/Rule.swift",
+      "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Models/UsageRecord.swift",
+      "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/AppMonitor.swift",
+      "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/Enforcer.swift",
+      "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/InstalledAppsScanner.swift",
+      "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/LaunchAtLogin.swift",
+      "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/LimitOverlayController.swift",
+      "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/RulesStore.swift",
+      "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/SleepWakeObserver.swift",
+      "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/Storage.swift",
+      "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/TestMode.swift",
+      "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/UsageStore.swift",
+      "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/AppPickerView.swift",
+      "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/Formatting.swift",
+      "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/LimitReachedView.swift",
+      "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/MenuBarContentView.swift",
+      "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/ProgressRingView.swift",
+      "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/RuleEditorView.swift",
+      "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/RuleListView.swift",
+      "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/SettingsView.swift",
+      "-I",
+      "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j12",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "AppBlocker_main",
+      "-swift-version",
+      "5",
+      "-I",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-L",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-plugin-path",
+      "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "app_blocker",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "AppBlocker" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker-entitlement.plist"
+    },
+    "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/AppBlockerApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Models/InstalledApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Models/Rule.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Models/UsageRecord.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/AppMonitor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/Enforcer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/InstalledAppsScanner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/LaunchAtLogin.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/LimitOverlayController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/RulesStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/SleepWakeObserver.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/Storage.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/TestMode.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Services/UsageStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/AppPickerView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/Formatting.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/LimitReachedView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/MenuBarContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/ProgressRingView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/RuleEditorView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/RuleListView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/Sources/AppBlocker/Views/SettingsView.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/sources"
+    },
+    "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/AppBlockerApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/AppMonitor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/AppPickerView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Enforcer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Formatting.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/InstalledApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/InstalledAppsScanner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/LaunchAtLogin.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/LimitOverlayController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/LimitReachedView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/MenuBarContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/ProgressRingView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Rule.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/RuleEditorView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/RuleListView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/RulesStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/SettingsView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/SleepWakeObserver.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/Storage.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/TestMode.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/UsageRecord.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.build/UsageStore.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/AppBlocker.product/Objects.LinkFileList"
+    },
+    "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/kensuong/dev/app-blocker/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+    }
+  }
+}
