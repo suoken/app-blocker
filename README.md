@@ -8,6 +8,8 @@ immediately.
 Built in Swift + SwiftUI as a single executable (no Xcode project file — opens directly
 from `Package.swift` in Xcode).
 
+Not fully tested but it does work.
+
 ## Requirements
 
 - macOS 13+ (you're on 26.4 — fine)
